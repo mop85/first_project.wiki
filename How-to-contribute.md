@@ -1,0 +1,1 @@
+This is short explanation of how you can contribute to this repository.
